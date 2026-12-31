@@ -4,27 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chess Machine</title>
-    <style>
-        body {
-            background: #1b1f27;
-            color: white;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding-top: 100px;
-        }
-
-        h1 {
-            font-size: 48px;
-        }
-
-        p {
-            color: #a0aab9;
-            font-size: 18px;
-        }
-    </style>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-    <h1>♟ CHESS MACHINE</h1>
-    <p>Your ultimate chess training platform.</p>
+    <header>
+        <h1>♟ CHESS MACHINE</h1>
+    </header>
+
+    <main>
+        <h2>Welcome to Chess Machine</h2>
+        <p>Your ultimate chess training platform.</p>
+    </main>
 </body>
 </html>
